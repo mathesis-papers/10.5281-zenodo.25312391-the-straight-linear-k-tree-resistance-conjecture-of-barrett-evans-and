@@ -1,0 +1,15 @@
+{
+  "id": "linear-k-tree-resistance",
+  "revision": 2,
+  "problem_ids": ["linear-k-tree-resistance"],
+  "topic": "The successive endpoint effective-resistance increments of straight linear k-trees",
+  "title": "The straight linear k-tree resistance conjecture of Barrett, Evans and Francis: extending the 2-tree and Evans–Hendel 3-tree results",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "We extend the k=2 result of Barrett, Evans, and Francis (2017, Theorem 30) and the k=3 theorem of Evans and Hendel (2025, eq. (1)) to every fixed k≥1, establishing Conjecture 44 in §7, p. 20 of arXiv:1712.05883v1. The successive endpoint effective-resistance increments tend to 6/[k(k+1)(2k+1)]. More generally, if edges of length ℓ have conductance w_ℓ, with w_1>0 and the other conductances nonnegative, the limit is 1/∑_{ℓ=1}^k ℓ²w_ℓ. A boundary correction to the affine resistance profile converges exponentially, with an explicit bound obtained by polynomial approximation of a banded matrix inverse.",
+  "summary": "LinearKTreeResistance.result proves existence of the unit-conductance Kirchhoff resistance sequence and the endpoint increment limit for each fixed positive k. The weighted extension, affine intercept bounds and Chebyshev error estimate are written proofs.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/a3bd63271ba9a93417e72a1187b62a5e4db94ada/D5/S3/Combinatorics/SpectralGraph/LinearKTreeResistance.lean#L793"
+}

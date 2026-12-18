@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 68207,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "85b29a03bb793db83e4d417e48552d5b7b535480b35f32b0d56c4639a493da86",
+      "sha256": "85b29a03bb793db83e4d417e48552d5b7b535480b35f32b0d56c4639a493da86"
+    },
+    "source": {
+      "bytes": 9010,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "35e6c71069b4ca61f7bccedcb413e9427d1187bfe56aec59fefa55f96e93423c",
+      "sha256": "35e6c71069b4ca61f7bccedcb413e9427d1187bfe56aec59fefa55f96e93423c"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We extend the k=2 result of Barrett, Evans, and Francis (2017, Theorem 30) and the k=3 theorem of Evans and Hendel (2025, eq. (1)) to every fixed k≥1, establishing Conjecture 44 in §7, p. 20 of arXiv:1712.05883v1. The successive endpoint effective-resistance increments tend to 6/[k(k+1)(2k+1)]. More generally, if edges of length ℓ have conductance w_ℓ, with w_1>0 and the other conductances nonnegative, the limit is 1/∑_{ℓ=1}^k ℓ²w_ℓ. A boundary correction to the affine resistance profile converges exponentially, with an explicit bound obtained by polynomial approximation of a banded matrix inverse.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "a3bd63271ba9a93417e72a1187b62a5e4db94ada",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/a3bd63271ba9a93417e72a1187b62a5e4db94ada/D5/S3/Combinatorics/SpectralGraph/LinearKTreeResistance.lean#L793"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 68207,
+      "sha256": "85b29a03bb793db83e4d417e48552d5b7b535480b35f32b0d56c4639a493da86",
+      "url": "/api/v1/collected-papers/linear-k-tree-resistance/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-18T21:18:54.638791834Z",
+    "record": "linear-k-tree-resistance",
+    "repository_name": "10.5281-zenodo.25312391-the-straight-linear-k-tree-resistance-conjecture-of-barrett-evans-and",
+    "source": {
+      "bytes": 9010,
+      "sha256": "35e6c71069b4ca61f7bccedcb413e9427d1187bfe56aec59fefa55f96e93423c",
+      "url": "/api/v1/collected-papers/linear-k-tree-resistance/files/source?version=2"
+    },
+    "title": "The straight linear k-tree resistance conjecture of Barrett, Evans and Francis: extending the 2-tree and Evans–Hendel 3-tree results",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-18T21:18:54.638791834Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "linear-k-tree-resistance"
+  }
+}

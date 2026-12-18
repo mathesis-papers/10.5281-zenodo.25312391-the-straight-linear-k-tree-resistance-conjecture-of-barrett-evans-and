@@ -1,0 +1,7 @@
+120 exact cut/Laplacian equalities (1 <= k <= 5, 2 <= n <= 25).
+110 exact defect formulas and resistance expansions (n - 1 >= k).
+40 exact moment comparisons (2 <= k <= 5, 0 <= j <= 4; N0+1 and N0+4 vs. N0).
+85 weighted cut/Laplacian equalities (5 conductance vectors, 2 <= n <= 18).
+75 weighted defect formulas and resistance expansions (n - 1 >= k).
+40 weighted moment comparisons (0 <= j <= 4; N0+1 and N0+4 vs. N0).
+16 exact two-size inverse-polynomial error comparisons (1 <= m <= 4).

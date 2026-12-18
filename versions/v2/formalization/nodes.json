@@ -1,0 +1,78 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:linear-k-tree-resistance:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "a3bd63271ba9a93417e72a1187b62a5e4db94ada",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/a3bd63271ba9a93417e72a1187b62a5e4db94ada/D5/S3/Combinatorics/SpectralGraph/LinearKTreeResistance.lean#L793"
+      },
+      "lineage": "collected:linear-k-tree-resistance:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "linear-k-tree-resistance",
+      "scope": "in_scope",
+      "statement": "Fix an integer $k\\ge1$ and conductances $w_1>0$, $w_2,\\ldots,w_k\\ge0$.\nSet $a=w_1$, $D=\\sum_{\\ell=1}^{k}\\ell^2w_\\ell$. Then\n\\[\n \\lim_{n\\to\\infty}(R_{n+1}-R_n)=\\frac1D.\n\\]\nIf $D=a$, then $R_n=(n-1)/a$. Otherwise put $r=k-1$ and, for $i\\ge0$, set\n\\[\n f_i=\\sum_{\\ell=1}^k w_\\ell\\ell(\\ell-1-i)_+,\n \\quad q=1-\\frac aD,\\quad\n \\rho=\\frac{\\sqrt D-\\sqrt a}{\\sqrt D+\\sqrt a},\n\\]\nwhere $x_+=\\max(x,0)$. There is a constant $\\beta$ depending only on the\nconductances such that, for $N=n-1\\ge 2r+1$ and\n$m=\\lfloor(N-1)/r\\rfloor-1$,\n\\begin{equation}\n \\left|R_n-\\frac ND-\\beta\\right|\n \\le \\frac{4\\sum_{i=0}^{r-1}f_i^2}{aD^2}\\,\n \\min\\{q^m,2\\rho^m\\}.\n\\end{equation}\nMoreover, if $B=2\\sum_{i=0}^{r-1}f_i$ and\n$C=2\\sum_{i=0}^{r-1}f_i^2$, then\n\\begin{equation}\n \\frac{B+C/D}{D^2}\\le\\beta\\le\\frac{B+C/a}{D^2}.\n\\end{equation}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The straight linear k-tree resistance conjecture of Barrett, Evans and Francis: extending the 2-tree and Evans–Hendel 3-tree results",
+      "toolchain": null,
+      "version": 2,
+      "work": "linear-k-tree-resistance"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:linear-k-tree-resistance:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "a3bd63271ba9a93417e72a1187b62a5e4db94ada",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/a3bd63271ba9a93417e72a1187b62a5e4db94ada/D5/S3/Combinatorics/SpectralGraph/LinearKTreeResistance.lean#L793"
+      },
+      "lineage": "collected:linear-k-tree-resistance:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "linear-k-tree-resistance",
+      "scope": "in_scope",
+      "statement": "For unit conductances, the increment limit is $6/[k(k+1)(2k+1)]$.\nFor $k\\ge2$, the error estimate \\eqref{eq:rate} holds with $a=1$ and\n$D=k(k+1)(2k+1)/6$. In particular the maximum resistance in straight\nlinear $k$-trees tends to infinity.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "The straight linear k-tree resistance conjecture of Barrett, Evans and Francis: extending the 2-tree and Evans–Hendel 3-tree results",
+      "toolchain": null,
+      "version": 2,
+      "work": "linear-k-tree-resistance"
+    }
+  ]
+}

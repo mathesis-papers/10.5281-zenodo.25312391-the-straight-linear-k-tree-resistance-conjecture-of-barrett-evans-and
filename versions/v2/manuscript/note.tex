@@ -1,0 +1,225 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={The straight linear k-tree resistance conjecture of Barrett, Evans and Francis: extending the 2-tree and Evans--Hendel 3-tree results},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Effective resistance; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{The straight linear $k$-tree resistance conjecture of Barrett, Evans and Francis: extending the $2$-tree and Evans--Hendel $3$-tree results}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore; ChronoAI Pte Ltd, Singapore}
+\date{17 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We extend the $k=2$ result of Barrett, Evans, and Francis (2017, Theorem~30)
+and the $k=3$ theorem of Evans and Hendel (2025, eq.~(1)) to every fixed
+$k\ge1$, establishing Conjecture~44 in \S7, p.~20 of arXiv:1712.05883v1.
+The successive endpoint effective-resistance increments tend to
+$6/[k(k+1)(2k+1)]$. More generally, if edges of length $\ell$ have
+conductance $w_\ell$, with $w_1>0$ and the other conductances nonnegative,
+the limit is $1/\sum_{\ell=1}^k\ell^2w_\ell$. A boundary correction to the
+affine resistance profile converges exponentially, with an explicit bound
+obtained by polynomial approximation of a banded matrix inverse.
+\end{abstract}
+
+\section{The conjecture and its weighted form}
+For $n\ge2$, consider the graph with vertices $1,\dots,n$ and conductance
+$w_\ell$ on the edge $\{i,i+\ell\}$ for each $1\le\ell\le k$ and
+$1\le i\le n-\ell$. A zero conductance denotes an absent edge.
+The graph with all $w_\ell=1$ is the straight linear $k$-tree of
+\cite[Definition~43]{bef}. Write $R_n$ for the effective resistance between
+$1$ and $n$. Conjecture~44 of \cite{bef}, restated in \cite[Conjecture~4.5]{ef},
+predicts the increment limit quoted in the abstract. The $k=1$ case is a
+path. For $k=2$, \cite[Theorems~29--30]{bef} gives an exact formula and the
+limit. Evans and Hendel obtained determinant recurrences for $k=3$ in
+\cite[\S\S4.5--4.6, Theorem~14]{eh24}, where the displayed theorem treats
+the dominant-root approximation. Their subsequent Binet quotient
+\cite[\S5]{eh} establishes the limit and geometric convergence for the
+resistance itself. The bulk inverse-resistivity formula $D$ also occurs in
+\cite[Appendix~A, eq.~(A2)]{skc}. The following result controls the endpoint
+correction for every fixed range and allows different conductances at
+different edge lengths.
+
+\begin{theorem}\label{thm:main}
+Fix an integer $k\ge1$ and conductances $w_1>0$, $w_2,\ldots,w_k\ge0$.
+Set $a=w_1$, $D=\sum_{\ell=1}^{k}\ell^2w_\ell$. Then
+\[
+ \lim_{n\to\infty}(R_{n+1}-R_n)=\frac1D.
+\]
+If $D=a$, then $R_n=(n-1)/a$. Otherwise put $r=k-1$ and, for $i\ge0$, set
+\[
+ f_i=\sum_{\ell=1}^k w_\ell\ell(\ell-1-i)_+,
+ \quad q=1-\frac aD,\quad
+ \rho=\frac{\sqrt D-\sqrt a}{\sqrt D+\sqrt a},
+\]
+where $x_+=\max(x,0)$. There is a constant $\beta$ depending only on the
+conductances such that, for $N=n-1\ge 2r+1$ and
+$m=\lfloor(N-1)/r\rfloor-1$,
+\begin{equation}\label{eq:rate}
+ \left|R_n-\frac ND-\beta\right|
+ \le \frac{4\sum_{i=0}^{r-1}f_i^2}{aD^2}\,
+ \min\{q^m,2\rho^m\}.
+\end{equation}
+Moreover, if $B=2\sum_{i=0}^{r-1}f_i$ and
+$C=2\sum_{i=0}^{r-1}f_i^2$, then
+\begin{equation}\label{eq:beta}
+ \frac{B+C/D}{D^2}\le\beta\le\frac{B+C/a}{D^2}.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+For $D=a$ only nearest-neighbour edges are present, so the series law
+gives the assertion. Assume $D>a$. Index the $N$ cuts between successive
+vertices by $0,\dots,N-1$. For a unit current from vertex $1$ to vertex $n$,
+let $x_i$ be the voltage drop from vertex $i+1$ to vertex $i+2$.
+An edge of length $\ell$ spans an interval $I$ of $\ell$ cuts, with
+current $w_\ell\sum_{j\in I}x_j$. Every cut carries net current one.
+Writing $\mathbf1$ for the all-ones vector and $\mathbf1_I$ for the
+indicator vector of $I$, the cut equations are
+\[
+ Q_Nx=\mathbf1,\qquad
+ Q_N=\sum_I w_{|I|}\mathbf1_I\mathbf1_I^{\mathsf T},\qquad
+ R_n=\mathbf1^{\mathsf T}Q_N^{-1}\mathbf1.
+\]
+Here the sum runs over all intervals of at most $k$ cuts. Differences of
+successive cut currents give the net vertex injections, so the cut
+equations are equivalent to Kirchhoff's equations. Length-one intervals
+give the lower bound $aI_N\preceq Q_N$. For the upper bound, Cauchy--Schwarz
+gives, for every vector $y$,
+\[
+ y^{\mathsf T}Q_Ny
+ \le\sum_I w_{|I|}|I|\sum_{j\in I}y_j^2
+ \le D\|y\|_2^2.
+\]
+Each cut lies in at most $\ell$ intervals of length $\ell$. Thus
+$aI_N\preceq Q_N\preceq DI_N$, where $I_N$ is the identity and
+$\preceq$ denotes the positive semidefinite order.
+
+Put $c_N=D\mathbf1-Q_N\mathbf1$. In the bulk the row sums of $Q_N$
+are $D$. For $N\ge k$, an interval of length $\ell$ through cut $i$
+has start in $[i-\ell+1,i]\cap[0,N-\ell]$. The excluded starts at the
+two ends contribute $f_i$ and $f_{N-1-i}$ to the row-sum deficit.
+Consequently $c_N(i)=f_i+f_{N-1-i}$. For $N\ge2r+1$ its end supports
+are disjoint, with $\mathbf1^{\mathsf T}c_N=B$ and $\|c_N\|_2^2=C$.
+As $Q_N^{-1}\mathbf1=(\mathbf1+Q_N^{-1}c_N)/D$, symmetry yields
+\begin{equation}\label{eq:defect}
+ R_n=\frac ND+\frac{B+c_N^{\mathsf T}Q_N^{-1}c_N}{D^2}.
+\end{equation}
+
+We compare the quadratic form at different sizes. For any polynomial $p$
+of degree at most $j$, the value $c_N^{\mathsf T}p(Q_N)c_N$ is independent
+of $N$ once $N\ge(j+2)r+1$. To see this, expand a power $Q_N^h$ with
+$h\le j$ entry by entry. A term from the left support visits only cuts
+at most $(h+1)r-1$, since $Q_N$ has bandwidth $r$. Those indices miss
+the right support and are at most $N-k$. All intervals through such
+indices with nonnegative starts fit before the right boundary. Hence
+their matrix entries are independent of $N$. Reflection handles the
+right support. The same argument includes the constant polynomial.
+
+For an integer $m\ge1$, the polynomial
+$p(x)=D^{-1}\sum_{h=0}^{m-1}(1-x/D)^h$ obeys
+$|1/x-p(x)|\le q^m/a$ on $[a,D]$. A second polynomial gives a faster
+rate. Let $T_m$ denote the Chebyshev polynomial characterized by
+$T_m(\cos\theta)=\cos(m\theta)$. Put
+\[
+ z=\frac{D+a}{D-a},\quad
+ e_m(x)=\frac{T_m((D+a-2x)/(D-a))}{T_m(z)},\quad
+ p_*(x)=\frac{1-e_m(x)}{x}.
+\]
+Since $e_m(0)=1$, $p_*$ is a polynomial of degree at most $m-1$.
+The numerator of $e_m$ has absolute value at most one on $[a,D]$,
+and $T_m(z)=(\rho^{-m}+\rho^m)/2$ (by the Chebyshev recurrence).
+It follows that $|1/x-p_*(x)|\le2\rho^m/a$ on that interval.
+
+Let $s_N=c_N^{\mathsf T}Q_N^{-1}c_N$. For $N,N'\ge(m+1)r+1$ the
+quadratic forms of either polynomial agree. The spectral bounds and
+$\|c_N\|_2^2=\|c_{N'}\|_2^2=C$ therefore give
+\[
+ |s_N-s_{N'}|\le\frac{2C}{a}\min\{q^m,2\rho^m\}.
+\]
+As $m$ increases with both sizes and $q<1$, this proves that $s_N$ is
+Cauchy. Write $S$ for its limit. Fix $N\ge2r+1$ and take
+$m=\lfloor(N-1)/r\rfloor-1$, then let $N'\to\infty$ in the inequality.
+Equation~\eqref{eq:defect} gives \eqref{eq:rate} with $\beta=(B+S)/D^2$.
+The bounds $C/D\le s_N\le C/a$ give \eqref{eq:beta}. Taking differences
+of consecutive affine approximations proves the increment limit.
+\end{proof}
+
+\begin{corollary}\label{cor:unit}
+For unit conductances, the increment limit is $6/[k(k+1)(2k+1)]$.
+For $k\ge2$, the error estimate \eqref{eq:rate} holds with $a=1$ and
+$D=k(k+1)(2k+1)/6$. In particular the maximum resistance in straight
+linear $k$-trees tends to infinity.
+\end{corollary}
+\begin{proof}
+Sum the squares and apply Theorem~\ref{thm:main}. The maximum resistance
+is at least the endpoint resistance, which grows as $(n-1)/D$.
+\end{proof}
+
+\paragraph{Related questions.}
+Conjecture~49 of \cite[\S7, p.~21]{bef} allows bends in linear $2$-trees.
+Corollary~\ref{cor:unit} covers its straight special case. The argument
+uses translation-invariant edge conductances of bounded range and leaves
+the bent and triangular-grid cases separate. The block-tower conjecture
+\cite[Conjecture~4.6]{ef} was proved in \cite[Theorem~4.2]{sycx}.
+The square- and triangular-grid conjectures \cite[Conjectures~4.7--4.8]{ef}
+concern different graph families.
+
+\paragraph{Verification.}
+The Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/a3bd63271ba9a93417e72a1187b62a5e4db94ada/D5/S3/Combinatorics/SpectralGraph/LinearKTreeResistance.lean\#L793}{\texttt{LinearKTreeResistance.result}}
+proves existence of the Kirchhoff resistance sequence for each $k\ge1$
+with unit conductances and the increment limit for every such sequence.
+The weighted theorem and the quantitative estimates are written proofs.
+The accompanying exact-arithmetic checks compare cut and vertex Laplacian
+formulas, the boundary correction, and the stabilized moments for finite
+unit and rational-conductance examples.
+
+\begin{thebibliography}{9}
+\bibitem{bef} W. Barrett, E. J. Evans, and A. E. Francis,
+\emph{Resistance distance in straight linear 2-trees}, Discrete Applied
+Mathematics \textbf{258} (2019), 13--34.
+\href{https://doi.org/10.1016/j.dam.2018.10.043}{doi:10.1016/j.dam.2018.10.043}.
+Locators refer to \href{https://arxiv.org/abs/1712.05883v1}{arXiv:1712.05883v1}.
+\bibitem{ef} E. J. Evans and A. E. Francis,
+\emph{Algorithmic techniques for finding resistance distances on structured graphs},
+Discrete Applied Mathematics \textbf{320} (2022), 387--407.
+\href{https://doi.org/10.1016/j.dam.2022.04.012}{doi:10.1016/j.dam.2022.04.012}.
+Locators refer to \href{https://arxiv.org/abs/2108.07942v2}{arXiv:2108.07942v2}.
+\bibitem{eh} E. J. Evans and R. J. Hendel,
+\emph{Proof of a conjecture on the growth of the maximal resistance distance
+in a linear 3-tree}, The Fibonacci Quarterly (2026), 1--12.
+\href{https://doi.org/10.1080/00150517.2026.2638778}{doi:10.1080/00150517.2026.2638778}.
+Preprint: \href{https://arxiv.org/abs/2505.20539v1}{arXiv:2505.20539v1} (2025).
+\bibitem{sycx} W. Sun, Y. Yang, W. Chen, and S.-J. Xu,
+\emph{Solution to a conjecture on resistance distances of block tower graphs},
+\href{https://arxiv.org/abs/2406.04060v2}{arXiv:2406.04060v2} (2024).
+\bibitem{eh24} E. J. Evans and R. J. Hendel,
+\emph{Recursions satisfied by families of determinants with applications to
+resistance distance}, \href{https://arxiv.org/abs/2406.16205v1}{arXiv:2406.16205v1} (2024).
+\bibitem{skc} A. Stotland, T. Kottos, and D. Cohen,
+\emph{Random-matrix modeling of semi-linear response, the generalized variable
+range hopping picture, and the conductance of mesoscopic rings}, Physical
+Review B \textbf{81} (2010), 115464.
+\href{https://arxiv.org/abs/0908.3991v2}{arXiv:0908.3991v2}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

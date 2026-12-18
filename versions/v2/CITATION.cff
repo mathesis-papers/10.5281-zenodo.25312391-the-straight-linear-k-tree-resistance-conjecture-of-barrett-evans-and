@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "The straight linear k-tree resistance conjecture of Barrett, Evans and Francis: extending the 2-tree and Evans–Hendel 3-tree results"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-18"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/linear-k-tree-resistance?version=2"
+license: "CC-BY-4.0"
