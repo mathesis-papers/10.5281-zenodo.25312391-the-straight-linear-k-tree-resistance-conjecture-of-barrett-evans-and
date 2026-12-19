@@ -5,13 +5,15 @@
 We extend the k=2 result of Barrett, Evans, and Francis (2017, Theorem 30) and the k=3 theorem of Evans and Hendel (2025, eq. (1)) to every fixed k≥1, establishing Conjecture 44 in §7, p. 20 of arXiv:1712.05883v1. The successive endpoint effective-resistance increments tend to 6/[k(k+1)(2k+1)]. More generally, if edges of length ℓ have conductance w_ℓ, with w_1>0 and the other conductances nonnegative, the limit is 1/∑_{ℓ=1}^k ℓ²w_ℓ. A boundary correction to the affine resistance profile converges exponentially, with an explicit bound obtained by polynomial approximation of a banded matrix inverse.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25312392](https://doi.org/10.5281/zenodo.25312392)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25312391](https://doi.org/10.5281/zenodo.25312391)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [linear-k-tree-resistance](https://mathesis-omega-research.apps.chrono-ai.fun/papers/linear-k-tree-resistance?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). The straight linear k-tree resistance conjecture of Barrett, Evans and Francis: extending the 2-tree and Evans–Hendel 3-tree results. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/linear-k-tree-resistance?version=2
+Haobo Ma, Wenlin Zhang (2026). The straight linear k-tree resistance conjecture of Barrett, Evans and Francis: extending the 2-tree and Evans–Hendel 3-tree results. Mathesis, version 2. https://doi.org/10.5281/zenodo.25312392
 
 ## Statement progress
 
